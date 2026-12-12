@@ -1,0 +1,19 @@
+// Minimal env vars for tests — no real credentials needed
+process.env.OPENROUTER_API_KEY   = 'test-openrouter-key'
+process.env.OPENAI_API_KEY       = 'test-openai-key'
+process.env.SUPABASE_URL         = 'https://test.supabase.co'
+process.env.SUPABASE_SECRET_KEY = 'test-service-key'
+process.env.TAVILY_API_KEY       = 'test-tavily-key'
+process.env.OBSIDIAN_VAULT_PATH  = '/tmp/test-vault'
+process.env.N8N_API_KEY          = 'test-n8n-key'
+process.env.N8N_HOST             = 'http://localhost:5678'
+process.env.GITHUB_TOKEN_JARVIS  = 'test-github-token'
+process.env.JARVIS_API_KEY       = 'test-api-key'
+process.env.FIRECRAWL_API_KEY    = 'test-firecrawl-key'
+process.env.OPENKVK_API_KEY      = 'test-openkvk-key'
+process.env.GMAIL_CLIENT_ID      = 'test-gmail-client-id'
+process.env.GMAIL_CLIENT_SECRET  = 'test-gmail-client-secret'
+process.env.GMAIL_REDIRECT_URI   = 'http://localhost:3001/oauth/gmail/callback'
+process.env.GMAIL_REFRESH_TOKEN  = 'test-gmail-refresh-token'
+process.env.JARVIS_USAGE_TRACKING = 'off' // the wrapper's own tests turn it back on; everywhere else no test should write usage rows
+process.env.OUTBOUND_ENABLED    = 'true' // the real default is off (outbound paused); tests that cover the pause delete it themselves

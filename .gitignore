@@ -1,0 +1,29 @@
+node_modules/
+dist/
+.env
+.env.local
+.env*.txt
+*.log
+.DS_Store
+test-results/
+playwright-report/
+.claude/
+backend/startup.err
+
+# test coverage reports
+coverage/
+
+# supabase CLI local link state
+backend/supabase/.temp/
+
+# tsc -b build info (incremental compilation cache)
+*.tsbuildinfo
+
+# personal data (applications sheet with emails) — never versioned
+calibration-data/
+node_modules
+.env
+.env.*
+!.env.example
+dist
+*.log
